@@ -55,7 +55,7 @@ jobs:
           path: ./android/app/build/outputs/apk/release/app-release.apk
 
       - name: 📱 Run E2E Tests with Maestro Cloud
-        uses: mobile-dev-inc/action-maestro-cloud@v3.0.1
+        uses: mobile-dev-inc/action-maestro-cloud@v3.1.0
         with:
           api-key: ${{ secrets.MAESTRO_CLOUD_API_KEY }}
           project-id: ${{ secrets.MAESTRO_CLOUD_PROJECT_ID }}
