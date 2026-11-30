@@ -51,7 +51,7 @@ jobs:
           echo "Dependency audit did not pass; this report does not change the test result. See the audit step for findings or execution errors." >> "$GITHUB_STEP_SUMMARY"
 
       - name: Jest Coverage Comment
-        uses: MishaKav/jest-coverage-comment@v1.0.36
+        uses: MishaKav/jest-coverage-comment@v1.0.38
         if: (success() || failure()) && github.event_name == 'pull_request'
         with:
           coverage-summary-path: ./coverage/coverage-summary.json
